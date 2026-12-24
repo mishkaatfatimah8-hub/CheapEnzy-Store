@@ -4,293 +4,251 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHEAPENZY STORE | Local Deals. Better Choices.</title>
+<title>CHEAPENZY GROWTH | Get More Local Customers</title>
+<meta name="description" content="CHEAPENZY GROWTH helps local businesses generate more customer inquiries through digital marketing, lead capture and WhatsApp campaigns.">
 
 <style>
 :root{
-  --gold:#ffca18;
-  --gold2:#f5a900;
-  --bg:#080808;
-  --card:#111214;
-  --border:#303033;
-  --white:#fff;
-  --muted:#aaa;
+  --bg:#090a0e;
+  --panel:#12141b;
+  --panel2:#191c25;
+  --gold:#ffc928;
+  --gold2:#f3a900;
+  --text:#f7f7f8;
+  --muted:#a5a7b1;
+  --border:#292c36;
 }
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{
+  font-family:Inter,Arial,sans-serif;
   background:var(--bg);
-  color:var(--white);
-  font-family:Arial,Helvetica,sans-serif;
-  min-height:100vh;
+  color:var(--text);
+  line-height:1.6;
 }
-button,input,textarea,select{font:inherit}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
 button{cursor:pointer}
+.container{width:88%;max-width:1200px;margin:auto}
+.gold{color:var(--gold)}
 header{
-  height:74px;
-  border-bottom:1px solid #373737;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 7.5%;
-  background:#090909;
-  position:sticky;
-  top:0;
-  z-index:20;
+  position:sticky;top:0;z-index:20;
+  background:#090a0eef;
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
 }
-.logo{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-size:25px;
-  font-weight:900;
-  letter-spacing:-1px;
+.nav{
+  min-height:76px;display:flex;
+  justify-content:space-between;align-items:center;gap:20px;
 }
-.logo-bag{
-  width:35px;height:36px;
-  border:3px solid var(--gold);
-  border-radius:8px;
-  color:var(--gold);
-  display:grid;
-  place-items:center;
-  font-size:23px;
-  position:relative;
-}
-.logo-bag:before{
-  content:"";
-  position:absolute;
-  width:13px;height:10px;
-  border:3px solid var(--gold);
-  border-bottom:0;
-  border-radius:10px 10px 0 0;
-  top:-11px;
-}
+.logo{font-size:23px;font-weight:950;letter-spacing:-1px}
 .logo span{color:var(--gold)}
-nav{display:flex;align-items:center;gap:28px}
-nav button{
-  color:#eee;background:none;border:0;
-  font-weight:700;padding:27px 3px;
-  border-bottom:3px solid transparent;
+.logo small{
+  display:block;font-size:9px;letter-spacing:4px;
+  color:#aaa;margin-top:-5px;
 }
-nav button.active{color:var(--gold);border-color:var(--gold)}
-nav button:hover{color:var(--gold)}
-.gold-btn{
-  background:linear-gradient(135deg,#ffda36,#f4ad00);
-  color:#111;border:0;border-radius:24px;
-  padding:14px 23px;font-weight:800;
-  box-shadow:0 0 18px #ffca1822;
+.navlinks{display:flex;align-items:center;gap:27px}
+.navlinks a{font-size:14px;color:#ddd}
+.navlinks a:hover{color:var(--gold)}
+.btn{
+  display:inline-flex;justify-content:center;align-items:center;
+  gap:8px;padding:13px 22px;border:0;border-radius:10px;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  color:#111;font-weight:850;transition:.2s;
 }
-.gold-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.outline-btn{
-  background:#111;color:var(--gold);
-  border:1px solid var(--gold);
-  border-radius:22px;padding:11px 18px;font-weight:700;
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-outline{
+  border:1px solid #555;background:transparent;
+  color:white;border-radius:10px;padding:12px 20px;
 }
-main{width:84%;max-width:1450px;margin:22px auto 50px}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.menu{display:none;background:none;border:0;color:white;font-size:26px}
 .hero{
-  min-height:285px;border:1px solid #555;
-  border-radius:23px;overflow:hidden;
+  padding:100px 0 85px;
   background:
-    radial-gradient(ellipse at 80% 100%,#e5a900 0%,transparent 35%),
-    radial-gradient(ellipse at 95% 0%,#9b7600 0%,transparent 32%),
-    linear-gradient(110deg,#111 0%,#080808 60%,#29200a 100%);
-  box-shadow:0 0 25px #ffca1822;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:35px 5%;
-  position:relative;
+    radial-gradient(ellipse at 85% 35%,#8c671b33,transparent 38%),
+    radial-gradient(ellipse at 15% 10%,#29304a55,transparent 40%);
 }
-.hero:after{
-  content:"";position:absolute;right:-100px;bottom:-180px;
-  width:420px;height:300px;border-radius:50%;
-  border:35px solid #ffca18;transform:rotate(-25deg);
-  opacity:.8;filter:blur(1px);
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:55px;
 }
-.hero-content{position:relative;z-index:2;max-width:600px}
-.hero h1{font-size:clamp(35px,4.3vw,64px);line-height:1.03;font-weight:900}
-.hero h1 span{color:var(--gold)}
-.hero p{color:#ddd;font-size:19px;line-height:1.4;margin:13px 0}
-.hero-art{
-  position:relative;z-index:2;
-  font-size:clamp(100px,15vw,190px);
-  filter:drop-shadow(0 10px 12px #000);
-  margin-right:8%;
+.eyebrow{
+  color:var(--gold);font-size:12px;font-weight:900;
+  letter-spacing:2.5px;text-transform:uppercase;
+  margin-bottom:18px;
 }
-.searchbar{
-  display:flex;align-items:center;gap:10px;
-  border:1px solid #555;background:#111216;
-  border-radius:18px;padding:5px 6px 5px 18px;
-  margin:23px 0 28px;
+.hero h1{
+  font-size:clamp(42px,5.4vw,72px);
+  line-height:1.06;letter-spacing:-2px;
+  margin-bottom:22px;
 }
-.searchbar span{font-size:24px;color:#ccc}
-.searchbar input{
-  flex:1;min-width:0;background:transparent;
-  border:0;outline:0;color:white;padding:10px;
+.hero p{font-size:18px;color:#b9bac2;max-width:570px;margin-bottom:30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.trust-note{font-size:12px;color:#92939c;margin-top:20px}
+.dashboard-art{
+  background:linear-gradient(145deg,#20232c,#101116);
+  border:1px solid #41414a;border-radius:22px;
+  padding:25px;box-shadow:0 25px 70px #0008;
+  transform:rotate(1deg);
 }
-.searchbar button{border-radius:14px;padding:13px 22px}
-.section-head{
-  display:flex;justify-content:space-between;
-  align-items:center;gap:15px;margin:25px 0 14px;
+.art-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}
+.art-top b{font-size:14px}
+.live{color:#80df9d;font-size:12px}
+.art-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.metric{
+  background:#292c35;border:1px solid #3c3e48;
+  padding:17px;border-radius:13px;
 }
-.section-head h2{font-size:24px;border-left:6px solid var(--gold);padding-left:13px}
-select,.field input,.field textarea,.field select{
-  background:#171719;color:white;border:1px solid #444;
-  border-radius:10px;padding:12px;width:100%;outline:none;
+.metric small{color:#aaa;font-size:12px}
+.metric strong{display:block;font-size:27px;color:var(--gold);margin-top:7px}
+.chart{
+  height:140px;background:#191b22;border-radius:13px;
+  margin-top:14px;padding:15px;
+  display:flex;align-items:end;gap:10px;
 }
-.category-select{width:auto;min-width:160px}
-.products{
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
-  gap:20px;
+.bar{flex:1;background:linear-gradient(#ffda51,#bc8100);border-radius:5px 5px 0 0}
+.art-bottom{display:flex;justify-content:space-between;color:#aaa;font-size:11px;margin-top:12px}
+section{padding:82px 0}
+.section-title{text-align:center;max-width:700px;margin:0 auto 45px}
+.section-title .eyebrow{margin-bottom:10px}
+.section-title h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin-bottom:14px}
+.section-title p{color:var(--muted)}
+.features{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
 }
-.product-card{
-  background:var(--card);border:1px solid #333;
-  border-radius:23px;padding:12px;position:relative;
-  transition:.2s;overflow:hidden;
+.feature{
+  background:var(--panel);border:1px solid var(--border);
+  padding:27px;border-radius:16px;transition:.2s;
 }
-.product-card:hover{
-  border-color:var(--gold);
-  transform:translateY(-4px);
-  box-shadow:0 8px 25px #000;
+.feature:hover{border-color:#b58b27;transform:translateY(-4px)}
+.feature-icon{
+  width:49px;height:49px;display:grid;place-items:center;
+  background:#ffc92819;border:1px solid #ffc92855;
+  color:var(--gold);border-radius:13px;font-size:23px;
+  margin-bottom:20px;
 }
-.product-image{
-  height:165px;background:#e9e9e9;
-  border-radius:14px;display:flex;
-  align-items:center;justify-content:center;overflow:hidden;
+.feature h3{font-size:19px;margin-bottom:9px}
+.feature p{font-size:14px;color:var(--muted)}
+.how{background:#101116;border-top:1px solid #242630;border-bottom:1px solid #242630}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.step{padding:20px;text-align:center}
+.step-number{
+  width:55px;height:55px;border-radius:50%;
+  display:grid;place-items:center;margin:0 auto 17px;
+  background:var(--gold);color:#111;font-weight:950;font-size:22px;
 }
-.product-image img{width:100%;height:100%;object-fit:contain}
-.product-card h3{font-size:18px;margin:13px 5px 8px}
-.price{color:var(--gold);font-weight:900;font-size:20px;margin:0 5px 13px}
-.old-price{font-size:13px;color:#999;text-decoration:line-through;margin-left:7px;font-weight:400}
-.product-card .outline-btn{width:100%;margin-top:2px}
-.tag{
-  position:absolute;top:19px;right:18px;
+.step h3{margin-bottom:9px}
+.step p{color:var(--muted);font-size:14px}
+.business-types{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+}
+.business{
+  background:var(--panel);border:1px solid var(--border);
+  padding:23px 14px;text-align:center;border-radius:14px;
+}
+.business span{font-size:30px;display:block;margin-bottom:10px}
+.business b{font-size:14px}
+.benefits{
+  display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;
+}
+.benefits-panel{
+  background:linear-gradient(140deg,#25200f,#111319);
+  border:1px solid #66521e;border-radius:20px;padding:30px;
+}
+.benefits-panel h3{font-size:25px;margin-bottom:16px}
+.check{display:flex;gap:12px;margin:15px 0;color:#ddd}
+.check span{color:var(--gold);font-weight:900}
+.benefits-copy h2{font-size:39px;line-height:1.2;margin-bottom:17px}
+.benefits-copy p{color:var(--muted);margin-bottom:18px}
+.pricing{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+}
+.plan{
+  background:var(--panel);border:1px solid var(--border);
+  padding:28px;border-radius:17px;position:relative;
+}
+.plan.featured{border-color:var(--gold);box-shadow:0 0 30px #ffc92813}
+.popular{
+  position:absolute;right:17px;top:17px;
   background:var(--gold);color:#111;
-  padding:6px 10px;border-radius:8px;
-  font-size:12px;font-weight:900;z-index:2;
+  padding:5px 9px;border-radius:20px;font-size:10px;font-weight:900;
 }
-.stock-small{font-size:12px;color:#aaa;margin:0 5px 10px}
-.empty{
-  border:1px dashed #555;border-radius:18px;
-  padding:40px;text-align:center;color:#aaa;grid-column:1/-1;
+.plan h3{font-size:20px;margin-bottom:9px}
+.plan .price{font-size:34px;font-weight:900;color:var(--gold);margin:12px 0}
+.plan .price small{font-size:12px;color:#aaa;font-weight:400}
+.plan p{font-size:13px;color:var(--muted);margin-bottom:18px}
+.plan ul{list-style:none;margin:20px 0}
+.plan li{padding:8px 0;border-bottom:1px solid #292c35;font-size:13px;color:#ddd}
+.plan li:before{content:"✓";color:var(--gold);margin-right:10px}
+.plan .btn,.plan .btn-outline{width:100%}
+.contact{
+  background:radial-gradient(ellipse at 50% 0%,#85610d30,transparent 60%),#111217;
 }
-footer{
-  border-top:1px solid #444;padding:28px 8%;
-  display:flex;justify-content:center;align-items:center;
-  color:#bbb;text-align:center;
+.contact-grid{
+  display:grid;grid-template-columns:.85fr 1.15fr;
+  gap:45px;align-items:start;
 }
-footer b{color:var(--gold)}
-.page{display:none}
-.page.active{display:block}
-.dashboard-stats{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:15px;margin:20px 0;
+.contact-copy h2{font-size:40px;line-height:1.2;margin-bottom:18px}
+.contact-copy p{color:var(--muted);margin-bottom:20px}
+.contact-info{margin-top:27px;color:#ddd;font-size:14px}
+.contact-info div{margin:12px 0}
+.contact-form{
+  background:#191b22;border:1px solid #393b44;
+  padding:27px;border-radius:17px;
 }
-.stat{
-  background:#121212;border:1px solid #333;
-  border-radius:16px;padding:20px;
+.contact-form h3{font-size:23px;margin-bottom:7px}
+.contact-form>p{color:#aaa;font-size:13px;margin-bottom:22px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.form-field{margin-bottom:15px}
+.form-field label{display:block;font-size:12px;color:#ddd;margin-bottom:7px}
+.form-field input,.form-field select,.form-field textarea{
+  width:100%;padding:13px;border:1px solid #41434d;
+  background:#101116;color:white;border-radius:9px;outline:none;
 }
-.stat strong{display:block;color:var(--gold);font-size:26px;margin-top:8px}
-.my-product-row{
-  display:flex;align-items:center;gap:15px;
-  background:#131313;border:1px solid #333;
-  padding:12px;border-radius:14px;margin:12px 0;
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{
+  border-color:var(--gold);
 }
-.my-product-row img{
-  width:75px;height:70px;object-fit:contain;
-  background:#eee;border-radius:9px;
+.form-field textarea{height:100px;resize:vertical}
+.contact-form .btn{width:100%}
+.form-message{font-size:13px;color:#8de6a6;margin-top:12px;display:none}
+.faq{max-width:800px;margin:auto}
+details{
+  border:1px solid var(--border);background:var(--panel);
+  padding:18px 20px;border-radius:12px;margin:12px 0;
 }
-.my-product-row .info{flex:1;min-width:0}
-.my-product-row .info b{display:block;margin-bottom:7px}
-.small-actions{display:flex;gap:7px;flex-wrap:wrap}
-.small-btn{
-  padding:9px 12px;border-radius:9px;
-  border:1px solid #555;background:#222;color:white;
+summary{cursor:pointer;font-weight:750}
+details p{color:var(--muted);font-size:14px;margin-top:12px}
+footer{border-top:1px solid var(--border);padding:35px 0;color:#999}
+.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-row b{color:var(--gold)}
+.footer-links{display:flex;gap:20px;font-size:13px}
+.footer-links a:hover{color:var(--gold)}
+.disclaimer{
+  border-top:1px solid #282a32;margin-top:25px;
+  padding-top:16px;font-size:11px;color:#777;
 }
-.delete-btn{border-color:#b94444;color:#ff8585}
-.modal-bg{
-  display:none;position:fixed;inset:0;
-  background:#000c;z-index:50;
-  align-items:center;justify-content:center;
-  padding:15px;overflow-y:auto;
-}
-.modal-bg.show{display:flex}
-.modal{
-  width:100%;max-width:650px;max-height:92vh;
-  overflow-y:auto;background:#111214;
-  border:1px solid #555;border-radius:20px;
-  padding:23px;position:relative;
-}
-.modal h2{color:var(--gold);margin-bottom:18px}
-.close{
-  position:absolute;right:16px;top:13px;
-  background:#292929;border:0;color:white;
-  width:34px;height:34px;border-radius:50%;font-size:20px;
-}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-.field{margin-bottom:13px}
-.field label{display:block;margin-bottom:7px;color:#ddd;font-size:14px}
-.field textarea{min-height:90px;resize:vertical}
-.full{grid-column:1/-1}
-.form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.form-actions button{flex:1}
-.detail-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.detail-main-img{
-  width:100%;height:260px;object-fit:contain;
-  background:#eee;border-radius:14px;
-}
-.detail-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.detail-thumbs img{
-  width:58px;height:55px;object-fit:contain;
-  background:#eee;border:1px solid #555;border-radius:8px;cursor:pointer;
-}
-.detail-price{font-size:27px;color:var(--gold);font-weight:900;margin:12px 0}
-.detail-info p{color:#ccc;line-height:1.55;margin:10px 0}
-.rating{color:var(--gold);margin:9px 0}
-.review-box{border-top:1px solid #333;margin-top:20px;padding-top:15px}
-.review{padding:10px 0;border-bottom:1px solid #333;color:#ccc}
-.cart-row{
-  display:flex;gap:13px;align-items:center;
-  padding:13px 0;border-bottom:1px solid #333;
-}
-.cart-row img{width:75px;height:70px;object-fit:contain;background:#eee;border-radius:8px}
-.cart-row .info{flex:1}
-.cart-total{font-size:22px;color:var(--gold);font-weight:900;text-align:right;margin:20px 0}
-.floating-add{
-  position:fixed;right:25px;bottom:25px;
-  width:62px;height:62px;border-radius:50%;
-  border:0;background:var(--gold);color:#111;
-  font-size:36px;font-weight:500;
-  box-shadow:0 5px 25px #ffca1866;z-index:25;
-}
-.hidden{display:none!important}
 @media(max-width:850px){
-  header{padding:0 4%;height:auto;min-height:70px;flex-wrap:wrap}
-  nav{gap:12px;overflow-x:auto;width:100%;justify-content:center}
-  nav button{padding:12px 3px;font-size:12px;white-space:nowrap}
-  .logo{font-size:21px}
-  main{width:92%}
-  .hero{min-height:245px;padding:25px}
-  .hero-art{margin-right:0}
+  .navlinks{display:none;position:absolute;top:76px;left:0;width:100%;
+    background:#101116;padding:20px;flex-direction:column;align-items:stretch}
+  .navlinks.open{display:flex}
+  .menu{display:block}
+  .navlinks .btn{width:100%}
+  .hero-grid,.benefits,.contact-grid{grid-template-columns:1fr}
+  .dashboard-art{max-width:550px;margin:auto;width:100%}
+  .features,.steps,.pricing{grid-template-columns:1fr 1fr}
 }
-@media(max-width:600px){
-  .hero-art{font-size:75px}
+@media(max-width:560px){
+  .container{width:91%}
+  .hero{padding:65px 0}
+  .hero h1{font-size:44px}
   .hero p{font-size:15px}
-  .hero h1{font-size:34px}
-  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .product-card{padding:8px;border-radius:15px}
-  .product-image{height:125px}
-  .product-card h3{font-size:15px}
-  .price{font-size:16px}
-  .old-price{font-size:10px}
-  .outline-btn{padding:9px 8px;font-size:12px}
-  .section-head h2{font-size:19px}
-  .category-select{min-width:115px;font-size:12px}
-  .dashboard-stats{grid-template-columns:1fr}
-  .detail-layout{grid-template-columns:1fr}
-  .form-grid{grid-template-columns:1fr}
-  .full{grid-column:auto}
-  .my-product-row{align-items:flex-start;flex-wrap:wrap}
-  .small-actions{width:100%}
-  .floating-add{right:16px;bottom:16px}
+  section{padding:62px 0}
+  .features,.steps,.pricing{grid-template-columns:1fr}
+  .business-types{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+  .benefits-copy h2,.contact-copy h2{font-size:32px}
+  .footer-row{flex-direction:column}
 }
 </style>
 </head>
@@ -298,500 +256,379 @@ footer b{color:var(--gold)}
 <body>
 
 <header>
-  <div class="logo">
-    <div class="logo-bag">♧</div>
-    <div>CHEAPEN<span>ZY</span></div>
+  <div class="container nav">
+    <a class="logo" href="#home">CHEAPENZY <span>GROWTH</span><small>LOCAL BUSINESS MARKETING</small></a>
+    <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#features" onclick="closeMenu()">Features</a>
+      <a href="#how" onclick="closeMenu()">How It Works</a>
+      <a href="#pricing" onclick="closeMenu()">Pricing</a>
+      <a href="#contact" class="btn" onclick="closeMenu()">Get Started →</a>
+    </nav>
   </div>
-  <nav>
-    <button class="active" onclick="showPage('home',this)">⌂ Home</button>
-    <button onclick="showPage('shop',this)">♧ Shop</button>
-    <button onclick="showPage('dashboard',this)">▥ Seller Dashboard</button>
-    <button onclick="showPage('cart',this)">🛒 Cart(<span id="cartCount">0</span>)</button>
-    <button class="gold-btn" onclick="openSell()">◇ Sell Product</button>
-  </nav>
 </header>
 
 <main>
-  <!-- HOME -->
-  <section id="home" class="page active">
-    <div class="hero">
-      <div class="hero-content">
-        <h1>Great Finds.<br><span>Better Prices.</span></h1>
-        <p>Discover products from local sellers. Find what you need<br> at the right price.</p>
-        <button class="gold-btn" onclick="showPage('shop')">Explore Products →</button>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">✦ SMART MARKETING FOR LOCAL BUSINESSES</div>
+      <h1>Turn Local Searches Into <span class="gold">Real Customers.</span></h1>
+      <p>
+        Grow your business with smarter lead generation.
+        Capture customer inquiries, connect through WhatsApp,
+        and turn more opportunities into sales.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Get Your Free Demo →</a>
+        <a href="#how" class="btn-outline">See How It Works</a>
       </div>
-      <div class="hero-art">🛒</div>
+      <div class="trust-note">Designed for restaurants, shops and local service businesses.</div>
     </div>
 
-    <div class="searchbar">
-      <span>⌕</span>
-      <input id="homeSearch" placeholder="Search wallets, headphones, phones..." oninput="renderProducts('homeProducts')">
-      <button class="gold-btn" onclick="showPage('shop')">⌕</button>
+    <div class="dashboard-art">
+      <div class="art-top">
+        <b>Business Overview</b>
+        <span class="live">● Sample Dashboard</span>
+      </div>
+      <div class="art-metrics">
+        <div class="metric"><small>Customer Inquiries</small><strong>128</strong></div>
+        <div class="metric"><small>New Leads</small><strong>86</strong></div>
+        <div class="metric"><small>Campaign Visits</small><strong>1.2K</strong></div>
+        <div class="metric"><small>Response Rate</small><strong>74%</strong></div>
+      </div>
+      <div class="chart">
+        <div class="bar" style="height:30%"></div>
+        <div class="bar" style="height:48%"></div>
+        <div class="bar" style="height:42%"></div>
+        <div class="bar" style="height:65%"></div>
+        <div class="bar" style="height:56%"></div>
+        <div class="bar" style="height:83%"></div>
+        <div class="bar" style="height:100%"></div>
+      </div>
+      <div class="art-bottom"><span>Illustrative data</span><span>Marketing performance</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">WHAT WE OFFER</div>
+      <h2>Everything You Need to <span class="gold">Find More Customers</span></h2>
+      <p>Simple digital marketing tools that help local businesses attract, capture and follow up with potential customers.</p>
+    </div>
+    <div class="features">
+      <article class="feature">
+        <div class="feature-icon">🎯</div>
+        <h3>Targeted Lead Generation</h3>
+        <p>Reach people who may be interested in your products or services and encourage them to contact your business.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">📲</div>
+        <h3>WhatsApp Inquiries</h3>
+        <p>Make it easier for potential customers to start a conversation with your business through WhatsApp.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">📝</div>
+        <h3>Lead Capture Forms</h3>
+        <p>Collect customer names, contact details and service interests through clear inquiry forms.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">📍</div>
+        <h3>Local Audience Focus</h3>
+        <p>Build marketing campaigns around the areas and communities your business serves.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>Campaign Insights</h3>
+        <p>Understand campaign activity and review inquiries to make better marketing decisions.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">🤝</div>
+        <h3>Customer Follow-Up</h3>
+        <p>Organize new inquiries so your team can respond and continue conversations with potential customers.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">THE PROCESS</div>
+      <h2>How <span class="gold">CHEAPENZY GROWTH</span> Works</h2>
+      <p>Three simple steps to start building better connections with potential customers.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Tell Us About Your Business</h3>
+        <p>Share your business type, location, services and the customers you want to reach.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Launch Your Campaign</h3>
+        <p>Choose a marketing approach with lead forms, local campaigns and contact options.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Connect With New Leads</h3>
+        <p>Review customer inquiries and follow up to turn suitable opportunities into customers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">WHO WE HELP</div>
+      <h2>Made for <span class="gold">Local Businesses</span></h2>
+      <p>Whether you run a small shop or a growing service company, better customer connections can help your business move forward.</p>
+    </div>
+    <div class="business-types">
+      <div class="business"><span>🍽️</span><b>Restaurants & Cafes</b></div>
+      <div class="business"><span>🛍️</span><b>Retail Shops</b></div>
+      <div class="business"><span>💇</span><b>Salons & Beauty</b></div>
+      <div class="business"><span>🔧</span><b>Home Services</b></div>
+      <div class="business"><span>🏋️</span><b>Fitness Studios</b></div>
+      <div class="business"><span>🏥</span><b>Clinics</b></div>
+      <div class="business"><span>🚗</span><b>Auto Services</b></div>
+      <div class="business"><span>📚</span><b>Education Centers</b></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container benefits">
+    <div class="benefits-copy">
+      <div class="eyebrow">WHY CHOOSE US</div>
+      <h2>Make Your Marketing More <span class="gold">Purposeful.</span></h2>
+      <p>Posting online is only one part of growing a business. You also need a way to turn attention into real conversations.</p>
+      <p>CHEAPENZY GROWTH focuses on helping local businesses create clear paths from discovery to customer inquiry.</p>
+      <a href="#contact" class="btn">Talk About Your Business →</a>
+    </div>
+    <div class="benefits-panel">
+      <h3>Built Around Your Business Goals</h3>
+      <div class="check"><span>✓</span> Reach a relevant local audience</div>
+      <div class="check"><span>✓</span> Make it easy for customers to contact you</div>
+      <div class="check"><span>✓</span> Organize inquiries in one place</div>
+      <div class="check"><span>✓</span> Understand your marketing activity</div>
+      <div class="check"><span>✓</span> Improve your customer follow-up process</div>
+      <div class="check"><span>✓</span> Choose a plan that suits your goals</div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="background:#101116">
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">SIMPLE PLANS</div>
+      <h2>Choose Your <span class="gold">Growth Plan</span></h2>
+      <p>Sample pricing packages for the landing page concept. Final prices and services can be customized.</p>
+    </div>
+    <div class="pricing">
+      <article class="plan">
+        <h3>Starter</h3>
+        <p>For small businesses beginning online marketing.</p>
+        <div class="price">Rs. 4,999 <small>/ month</small></div>
+        <ul>
+          <li>Business inquiry form</li>
+          <li>Basic lead organization</li>
+          <li>WhatsApp contact button</li>
+          <li>Monthly activity summary</li>
+        </ul>
+        <a class="btn-outline" href="#contact">Choose Starter</a>
+      </article>
+      <article class="plan featured">
+        <span class="popular">POPULAR</span>
+        <h3>Growth</h3>
+        <p>For businesses looking to build a stronger customer pipeline.</p>
+        <div class="price">Rs. 9,999 <small>/ month</small></div>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Campaign planning</li>
+          <li>Lead capture landing page</li>
+          <li>Campaign performance report</li>
+          <li>Follow-up recommendations</li>
+        </ul>
+        <a class="btn" href="#contact">Choose Growth →</a>
+      </article>
+      <article class="plan">
+        <h3>Business Pro</h3>
+        <p>For businesses with more advanced marketing needs.</p>
+        <div class="price">Custom <small>/ quote</small></div>
+        <ul>
+          <li>Everything in Growth</li>
+          <li>Custom marketing strategy</li>
+          <li>Multiple campaign support</li>
+          <li>Advanced reporting concept</li>
+          <li>Personalized consultation</li>
+        </ul>
+        <a class="btn-outline" href="#contact">Request a Quote</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container contact-grid">
+    <div class="contact-copy">
+      <div class="eyebrow">LET'S GROW TOGETHER</div>
+      <h2>Ready to Find More <span class="gold">Customers?</span></h2>
+      <p>Tell us a little about your business. We'll use your details to understand your goals and discuss a suitable lead-generation approach.</p>
+      <div class="contact-info">
+        <div>✦ Designed for local businesses</div>
+        <div>✦ Marketing and lead generation</div>
+        <div>✦ Personalized growth discussions</div>
+      </div>
     </div>
 
-    <div class="section-head">
-      <h2>Explore Products</h2>
-      <select class="category-select" id="homeCategory" onchange="renderProducts('homeProducts')">
-        <option value="">▦ All Categories</option>
-        <option>Electronics</option><option>Fashion</option>
-        <option>Accessories</option><option>Home</option>
-        <option>Other</option>
-      </select>
-    </div>
-    <div class="products" id="homeProducts"></div>
-  </section>
-
-  <!-- SHOP -->
-  <section id="shop" class="page">
-    <div class="section-head">
-      <h2>Shop All Products</h2>
-      <select class="category-select" id="shopCategory" onchange="renderProducts('shopProducts')">
-        <option value="">All Categories</option>
-        <option>Electronics</option><option>Fashion</option>
-        <option>Accessories</option><option>Home</option>
-        <option>Other</option>
-      </select>
-    </div>
-    <div class="searchbar">
-      <span>⌕</span>
-      <input id="shopSearch" placeholder="Search products..." oninput="renderProducts('shopProducts')">
-    </div>
-    <div class="products" id="shopProducts"></div>
-  </section>
-
-  <!-- SELLER DASHBOARD -->
-  <section id="dashboard" class="page">
-    <div class="section-head">
-      <h2>Seller Dashboard</h2>
-      <button class="gold-btn" onclick="openSell()">＋ Add Product</button>
-    </div>
-    <div class="dashboard-stats">
-      <div class="stat">My Products<strong id="statProducts">0</strong></div>
-      <div class="stat">Items Sold<strong id="statSold">0</strong></div>
-      <div class="stat">Available Stock<strong id="statStock">0</strong></div>
-    </div>
-    <h3 style="margin:25px 0 15px">My Products</h3>
-    <div id="myProducts"></div>
-  </section>
-
-  <!-- CART -->
-  <section id="cart" class="page">
-    <div class="section-head"><h2>Shopping Cart</h2></div>
-    <div id="cartItems"></div>
-    <div class="cart-total" id="cartTotal">Total: Rs. 0</div>
-    <button class="gold-btn" onclick="checkout()">Proceed to Checkout</button>
-  </section>
-</main>
-
-<footer>© 2026 <b>&nbsp;CHEAPENZY&nbsp;</b> Local deals. Better choices.</footer>
-
-<button class="floating-add" title="Sell a product" onclick="openSell()">+</button>
-
-<!-- ADD / EDIT PRODUCT MODAL -->
-<div class="modal-bg" id="sellModal">
-  <div class="modal">
-    <button class="close" onclick="closeModal('sellModal')">×</button>
-    <h2 id="sellTitle">＋ Publish Your Product</h2>
-    <form id="productForm">
-      <input type="hidden" id="editId">
-      <div class="form-grid">
-        <div class="field">
-          <label>Product Name *</label>
-          <input id="pName" required placeholder="e.g. Smart Watch">
+    <form class="contact-form" id="leadForm">
+      <h3>Request a Free Demo</h3>
+      <p>Fill in the form to share your business requirements.</p>
+      <div class="form-row">
+        <div class="form-field">
+          <label>Your Name *</label>
+          <input name="name" required placeholder="Enter your name">
         </div>
-        <div class="field">
-          <label>Category *</label>
-          <select id="pCategory" required>
-            <option value="">Choose category</option>
-            <option>Electronics</option><option>Fashion</option>
-            <option>Accessories</option><option>Home</option><option>Other</option>
+        <div class="form-field">
+          <label>Business Name *</label>
+          <input name="business" required placeholder="Your business">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label>Email Address *</label>
+          <input name="email" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-field">
+          <label>Phone / WhatsApp *</label>
+          <input name="phone" required placeholder="Your contact number">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label>Business Type *</label>
+          <select name="type" required>
+            <option value="">Choose business type</option>
+            <option>Restaurant / Cafe</option>
+            <option>Retail Shop</option>
+            <option>Salon / Beauty</option>
+            <option>Home Services</option>
+            <option>Fitness</option>
+            <option>Clinic</option>
+            <option>Education</option>
+            <option>Other</option>
           </select>
         </div>
-        <div class="field">
-          <label>Selling Price (Rs.) *</label>
-          <input id="pPrice" type="number" min="1" required placeholder="1499">
-        </div>
-        <div class="field">
-          <label>Old Price (Rs.)</label>
-          <input id="pOldPrice" type="number" min="0" placeholder="2999">
-        </div>
-        <div class="field">
-          <label>Stock Quantity *</label>
-          <input id="pStock" type="number" min="0" required placeholder="10">
-        </div>
-        <div class="field">
-          <label>Your Seller Name *</label>
-          <input id="pSeller" required placeholder="Your name">
-        </div>
-        <div class="field full">
-          <label>Product Pictures * (Select up to 4 images)</label>
-          <input id="pImages" type="file" accept="image/*" multiple>
-          <small style="color:#aaa">Each image should be under 1.5 MB. You can keep existing images when editing.</small>
-          <div id="imagePreview" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"></div>
-        </div>
-        <div class="field full">
-          <label>Full Product Description *</label>
-          <textarea id="pDescription" required placeholder="Write all product details..."></textarea>
+        <div class="form-field">
+          <label>Business Location *</label>
+          <input name="location" required placeholder="City / Area">
         </div>
       </div>
-      <div class="form-actions">
-        <button type="button" class="outline-btn" onclick="closeModal('sellModal')">Cancel</button>
-        <button type="submit" class="gold-btn" id="publishBtn">Publish Product</button>
+      <div class="form-field">
+        <label>What is your main goal?</label>
+        <select name="goal">
+          <option>Get more customer inquiries</option>
+          <option>Increase local visibility</option>
+          <option>Promote products or services</option>
+          <option>Improve WhatsApp inquiries</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Tell us more (optional)</label>
+        <textarea name="message" placeholder="What would you like help with?"></textarea>
+      </div>
+      <button class="btn" type="submit">Submit My Request →</button>
+      <div class="form-message" id="formMessage">
+        Demo form submitted in this browser. Connect a backend to receive inquiries.
       </div>
     </form>
   </div>
-</div>
+</section>
 
-<!-- PRODUCT DETAILS MODAL -->
-<div class="modal-bg" id="detailModal">
-  <div class="modal">
-    <button class="close" onclick="closeModal('detailModal')">×</button>
-    <div id="detailContent"></div>
+<section>
+  <div class="container">
+    <div class="section-title">
+      <div class="eyebrow">COMMON QUESTIONS</div>
+      <h2>Frequently Asked <span class="gold">Questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>What is lead generation?</summary>
+        <p>Lead generation is the process of attracting people who may be interested in a business and collecting their inquiries or contact details with their permission.</p>
+      </details>
+      <details>
+        <summary>Which businesses can use this service?</summary>
+        <p>Restaurants, shops, salons, clinics, fitness studios, education centers and many other local businesses can use lead-generation marketing.</p>
+      </details>
+      <details>
+        <summary>How do customers contact my business?</summary>
+        <p>Depending on the campaign setup, potential customers can use inquiry forms, WhatsApp links or other business contact options.</p>
+      </details>
+      <details>
+        <summary>Are leads guaranteed?</summary>
+        <p>No specific number of leads or sales is guaranteed. Results depend on the audience, offer, location, campaign quality and other factors.</p>
+      </details>
+      <details>
+        <summary>Can I request a custom plan?</summary>
+        <p>Yes. Use the inquiry form to describe your business and marketing goals so a suitable plan can be discussed.</p>
+      </details>
+    </div>
   </div>
-</div>
+</section>
+</main>
 
-<!-- REVIEW MODAL -->
-<div class="modal-bg" id="reviewModal">
-  <div class="modal">
-    <button class="close" onclick="closeModal('reviewModal')">×</button>
-    <h2>Rate this product</h2>
-    <div class="field">
-      <label>Your name</label>
-      <input id="reviewName" placeholder="Your name">
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div><div class="logo">CHEAPENZY <span>GROWTH</span></div>
+        <small>Helping local businesses connect with customers.</small>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
     </div>
-    <div class="field">
-      <label>Rating</label>
-      <select id="reviewStars">
-        <option value="5">★★★★★ - 5</option>
-        <option value="4">★★★★ - 4</option>
-        <option value="3">★★★ - 3</option>
-        <option value="2">★★ - 2</option>
-        <option value="1">★ - 1</option>
-      </select>
+    <div class="disclaimer">
+      © 2026 CHEAPENZY GROWTH. All rights reserved.
+      This is a concept landing page. Dashboard figures and pricing are illustrative examples.
+      Actual lead collection, marketing campaigns and payments require connected services.
     </div>
-    <div class="field">
-      <label>Your review</label>
-      <textarea id="reviewText" placeholder="Write your review..."></textarea>
-    </div>
-    <button class="gold-btn" onclick="submitReview()">Submit Review</button>
   </div>
-</div>
+</footer>
 
 <script>
-const KEY_PRODUCTS="cheapenzystore_products_v1";
-const KEY_CART="cheapenzystore_cart_v1";
-const KEY_SELLER="cheapenzystore_seller_v1";
-
-let products=JSON.parse(localStorage.getItem(KEY_PRODUCTS)||"[]");
-let cart=JSON.parse(localStorage.getItem(KEY_CART)||"[]");
-let currentDetail=null;
-let reviewProduct=null;
-let editingImages=[];
-let selectedFiles=[];
-
-function save(){
-  localStorage.setItem(KEY_PRODUCTS,JSON.stringify(products));
-  localStorage.setItem(KEY_CART,JSON.stringify(cart));
+function toggleMenu(){
+  document.getElementById("navlinks").classList.toggle("open");
 }
-function money(n){return "Rs. "+Number(n||0).toLocaleString("en-PK")}
-function safe(s){
-  return String(s??"").replace(/[&<>"']/g,c=>({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  }[c]));
-}
-function getProduct(id){return products.find(p=>p.id===id)}
-function average(p){
-  if(!p.reviews||!p.reviews.length)return 0;
-  return p.reviews.reduce((a,r)=>a+Number(r.stars),0)/p.reviews.length;
-}
-function showPage(id,btn){
-  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
-  document.getElementById(id).classList.add("active");
-  document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
-  if(btn)btn.classList.add("active");
-  if(id==="home")renderProducts("homeProducts");
-  if(id==="shop")renderProducts("shopProducts");
-  if(id==="dashboard")renderDashboard();
-  if(id==="cart")renderCart();
-  window.scrollTo({top:0,behavior:"smooth"});
-}
-function openModal(id){document.getElementById(id).classList.add("show")}
-function closeModal(id){document.getElementById(id).classList.remove("show")}
-
-function renderProducts(target){
-  const isHome=target==="homeProducts";
-  const search=(document.getElementById(isHome?"homeSearch":"shopSearch")?.value||"").toLowerCase();
-  const category=document.getElementById(isHome?"homeCategory":"shopCategory")?.value||"";
-  const list=products.filter(p=>
-    p.name.toLowerCase().includes(search) &&
-    (!category||p.category===category)
-  );
-  const el=document.getElementById(target);
-  if(!list.length){
-    el.innerHTML='<div class="empty">No products yet. Be the first seller!<br><br><button class="gold-btn" onclick="openSell()">＋ Sell Product</button></div>';
-    return;
-  }
-  el.innerHTML=list.map(p=>{
-    const img=p.images?.[0]||"";
-    const avg=average(p);
-    return `<article class="product-card">
-      ${p.stock<=0?'<span class="tag">OUT OF STOCK</span>':(p.sold>0?'<span class="tag">★ Popular</span>':'')}
-      <div class="product-image" onclick="openDetails('${p.id}')" style="cursor:pointer">
-        ${img?`<img src="${img}" alt="${safe(p.name)}">`:"<span style='color:#555'>No image</span>"}
-      </div>
-      <h3>${safe(p.name)}</h3>
-      <div class="price">${money(p.price)}
-      ${p.oldPrice?`<span class="old-price">${money(p.oldPrice)}</span>`:""}</div>
-      <div class="stock-small">${p.stock>0?p.stock+" in stock":"Currently unavailable"} · ${avg? "★ "+avg.toFixed(1):"No ratings"}</div>
-      <button class="outline-btn" onclick="openDetails('${p.id}')">🛒 View Details →</button>
-    </article>`;
-  }).join("");
+function closeMenu(){
+  document.getElementById("navlinks").classList.remove("open");
 }
 
-function openSell(id=null){
-  document.getElementById("productForm").reset();
-  document.getElementById("editId").value="";
-  document.getElementById("imagePreview").innerHTML="";
-  editingImages=[];selectedFiles=[];
-  document.getElementById("sellTitle").textContent="＋ Publish Your Product";
-  document.getElementById("publishBtn").textContent="Publish Product";
-  if(id){
-    const p=getProduct(id);if(!p)return;
-    document.getElementById("editId").value=id;
-    document.getElementById("pName").value=p.name;
-    document.getElementById("pCategory").value=p.category;
-    document.getElementById("pPrice").value=p.price;
-    document.getElementById("pOldPrice").value=p.oldPrice||"";
-    document.getElementById("pStock").value=p.stock;
-    document.getElementById("pSeller").value=p.seller;
-    document.getElementById("pDescription").value=p.description;
-    editingImages=[...(p.images||[])];
-    document.getElementById("sellTitle").textContent="Edit Your Product";
-    document.getElementById("publishBtn").textContent="Save Changes";
-    showImagePreview();
-  }else{
-    const seller=localStorage.getItem(KEY_SELLER)||"";
-    document.getElementById("pSeller").value=seller;
-  }
-  openModal("sellModal");
-}
-
-function showImagePreview(){
-  const all=[...editingImages,...selectedFiles.map(f=>URL.createObjectURL(f))];
-  document.getElementById("imagePreview").innerHTML=all.map(src=>
-    `<img src="${src}" style="width:65px;height:60px;object-fit:contain;background:#eee;border-radius:8px">`
-  ).join("");
-}
-
-document.getElementById("pImages").addEventListener("change",e=>{
-  selectedFiles=[...e.target.files].slice(0,4);
-  showImagePreview();
-});
-
-function readFile(file){
-  return new Promise((resolve,reject)=>{
-    if(file.size>1.5*1024*1024){reject(new Error(file.name+" is over 1.5 MB"));return}
-    const reader=new FileReader();
-    reader.onload=()=>resolve(reader.result);
-    reader.onerror=()=>reject(new Error("Could not read "+file.name));
-    reader.readAsDataURL(file);
-  });
-}
-
-document.getElementById("productForm").addEventListener("submit",async e=>{
+document.getElementById("leadForm").addEventListener("submit",function(e){
   e.preventDefault();
-  const btn=document.getElementById("publishBtn");
-  btn.disabled=true;btn.textContent="Publishing...";
+
+  // Front-end demonstration only.
+  // Connect a secure backend or form service to receive real submissions.
+  const data=Object.fromEntries(new FormData(this).entries());
+
   try{
-    const id=document.getElementById("editId").value;
-    const old=id?getProduct(id):null;
-    const newImages=await Promise.all(selectedFiles.map(readFile));
-    const images=[...editingImages,...newImages].slice(0,4);
-    if(!images.length)throw new Error("Please select at least one product picture.");
-    const seller=document.getElementById("pSeller").value.trim();
-    localStorage.setItem(KEY_SELLER,seller);
-    const p={
-      id:old?old.id:"p_"+Date.now(),
-      name:document.getElementById("pName").value.trim(),
-      category:document.getElementById("pCategory").value,
-      price:Number(document.getElementById("pPrice").value),
-      oldPrice:Number(document.getElementById("pOldPrice").value)||0,
-      stock:Number(document.getElementById("pStock").value),
-      seller,
-      description:document.getElementById("pDescription").value.trim(),
-      images,
-      sold:old?old.sold:0,
-      reviews:old?old.reviews:[]
-    };
-    if(old)products=products.map(x=>x.id===old.id?p:x);
-    else products.unshift(p);
-    save();closeModal("sellModal");renderDashboard();
-    renderProducts("homeProducts");renderProducts("shopProducts");
-    alert(old?"Product updated!":"Your product has been published!");
-    showPage("dashboard");
-  }catch(err){alert(err.message||"Something went wrong.")}
-  finally{btn.disabled=false;btn.textContent=document.getElementById("editId").value?"Save Changes":"Publish Product"}
-});
-
-function openDetails(id){
-  const p=getProduct(id);if(!p)return;
-  currentDetail=id;
-  const avg=average(p);
-  document.getElementById("detailContent").innerHTML=`
-    <div class="detail-layout">
-      <div>
-        <img id="detailMainImage" class="detail-main-img" src="${p.images?.[0]||""}">
-        <div class="detail-thumbs">${(p.images||[]).map((img,i)=>
-          `<img src="${img}" onclick="document.getElementById('detailMainImage').src=this.src">`
-        ).join("")}</div>
-      </div>
-      <div class="detail-info">
-        <h2>${safe(p.name)}</h2>
-        <div class="detail-price">${money(p.price)}</div>
-        ${p.oldPrice?`<p><s>${money(p.oldPrice)}</s></p>`:""}
-        <p>Category: <b>${safe(p.category)}</b></p>
-        <p>Seller: <b>${safe(p.seller)}</b></p>
-        <p>Stock remaining: <b>${p.stock}</b></p>
-        <div class="rating">${avg?"★".repeat(Math.round(avg))+"☆".repeat(5-Math.round(avg))+" "+avg.toFixed(1)+" / 5":"☆☆☆☆☆ No ratings yet"}</div>
-        <p>${safe(p.description)}</p>
-        <button class="gold-btn" ${p.stock<=0?"disabled":""} onclick="addToCart('${p.id}')">${p.stock<=0?"Out of Stock":"Add to Cart"}</button>
-        <button class="outline-btn" onclick="openReview('${p.id}')">Write a Review</button>
-        ${isMyProduct(p)?`<div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
-          <button class="outline-btn" onclick="openSell('${p.id}')">Edit Product</button>
-          <button class="small-btn delete-btn" onclick="deleteProduct('${p.id}')">Delete My Product</button>
-        </div>`:""}
-      </div>
-    </div>
-    <div class="review-box">
-      <h3>Customer Reviews (${p.reviews?.length||0})</h3>
-      ${(p.reviews||[]).length?(p.reviews||[]).map(r=>
-        `<div class="review"><b>${safe(r.name)}</b> <span style="color:#ffca18">${"★".repeat(r.stars)}</span><p>${safe(r.text)}</p></div>`
-      ).join(""):"<p style='color:#aaa;margin-top:10px'>No reviews yet.</p>"}
-    </div>`;
-  openModal("detailModal");
-}
-function isMyProduct(p){
-  const seller=localStorage.getItem(KEY_SELLER)||"";
-  return seller && p.seller===seller;
-}
-function deleteProduct(id){
-  const p=getProduct(id);if(!p)return;
-  if(!isMyProduct(p)){alert("You can only delete products belonging to your seller profile.");return}
-  if(!confirm("Are you sure you want to delete this product?"))return;
-  products=products.filter(x=>x.id!==id);
-  cart=cart.filter(x=>x.id!==id);
-  save();closeModal("detailModal");renderDashboard();
-  renderProducts("homeProducts");renderProducts("shopProducts");renderCart();
-}
-function renderDashboard(){
-  const seller=localStorage.getItem(KEY_SELLER)||"";
-  const mine=products.filter(p=>seller&&p.seller===seller);
-  document.getElementById("statProducts").textContent=mine.length;
-  document.getElementById("statSold").textContent=mine.reduce((a,p)=>a+p.sold,0);
-  document.getElementById("statStock").textContent=mine.reduce((a,p)=>a+p.stock,0);
-  document.getElementById("myProducts").innerHTML=mine.length?mine.map(p=>`
-    <div class="my-product-row">
-      <img src="${p.images?.[0]||""}">
-      <div class="info"><b>${safe(p.name)}</b>
-        <span style="color:#ffca18">${money(p.price)}</span>
-        <small style="display:block;color:#aaa;margin-top:5px">Stock: ${p.stock} · Sold: ${p.sold}</small>
-      </div>
-      <div class="small-actions">
-        <button class="small-btn" onclick="openDetails('${p.id}')">View</button>
-        <button class="small-btn" onclick="openSell('${p.id}')">Edit</button>
-        <button class="small-btn" onclick="changeStock('${p.id}')">Update Stock</button>
-        <button class="small-btn delete-btn" onclick="deleteProduct('${p.id}')">Delete</button>
-      </div>
-    </div>`).join(""):'<div class="empty">You have not published any products yet.<br><br><button class="gold-btn" onclick="openSell()">＋ Add Your First Product</button></div>';
-}
-function changeStock(id){
-  const p=getProduct(id);if(!p)return;
-  const n=prompt("Enter new stock quantity:",p.stock);
-  if(n===null)return;
-  if(n.trim()===""||!Number.isInteger(Number(n))||Number(n)<0){alert("Enter a valid stock number.");return}
-  p.stock=Number(n);save();renderDashboard();
-  renderProducts("homeProducts");renderProducts("shopProducts");
-}
-
-function addToCart(id){
-  const p=getProduct(id);if(!p||p.stock<=0)return;
-  const item=cart.find(x=>x.id===id);
-  if(item){
-    if(item.qty>=p.stock){alert("No more stock available.");return}
-    item.qty++;
-  }else cart.push({id,qty:1});
-  save();updateCartCount();alert("Added to cart!");
-}
-function updateCartCount(){
-  document.getElementById("cartCount").textContent=cart.reduce((a,x)=>a+x.qty,0);
-}
-function renderCart(){
-  const el=document.getElementById("cartItems");
-  cart=cart.filter(x=>getProduct(x.id));
-  if(!cart.length){
-    el.innerHTML='<div class="empty">Your cart is empty. Go explore products!</div>';
-    document.getElementById("cartTotal").textContent="Total: Rs. 0";return;
+    const old=JSON.parse(localStorage.getItem("cheapenz_growth_demo_leads")||"[]");
+    old.push({...data,submittedAt:new Date().toISOString()});
+    localStorage.setItem("cheapenz_growth_demo_leads",JSON.stringify(old));
+  }catch(error){
+    console.log("Demo submission:",data);
   }
-  let total=0;
-  el.innerHTML=cart.map(item=>{
-    const p=getProduct(item.id);if(!p)return "";
-    total+=p.price*item.qty;
-    return `<div class="cart-row">
-      <img src="${p.images?.[0]||""}">
-      <div class="info"><b>${safe(p.name)}</b><p style="color:#ffca18">${money(p.price)}</p>
-      <small>Quantity: ${item.qty}</small></div>
-      <button class="small-btn" onclick="changeCartQty('${p.id}',-1)">−</button>
-      <button class="small-btn" onclick="changeCartQty('${p.id}',1)">+</button>
-      <button class="small-btn delete-btn" onclick="removeCart('${p.id}')">Remove</button>
-    </div>`;
-  }).join("");
-  document.getElementById("cartTotal").textContent="Total: "+money(total);
-}
-function changeCartQty(id,change){
-  const item=cart.find(x=>x.id===id),p=getProduct(id);
-  if(!item||!p)return;
-  const next=item.qty+change;
-  if(next<=0){removeCart(id);return}
-  if(next>p.stock){alert("Only "+p.stock+" items available.");return}
-  item.qty=next;save();renderCart();updateCartCount();
-}
-function removeCart(id){
-  cart=cart.filter(x=>x.id!==id);save();renderCart();updateCartCount();
-}
-function checkout(){
-  if(!cart.length){alert("Your cart is empty.");return}
-  alert("Your cart is ready. This demo does not process real payments or place online orders yet. Contact the seller to arrange your purchase.");
-}
 
-function openReview(id){
-  reviewProduct=id;
-  closeModal("detailModal");
-  document.getElementById("reviewName").value="";
-  document.getElementById("reviewText").value="";
-  openModal("reviewModal");
-}
-function submitReview(){
-  const p=getProduct(reviewProduct);if(!p)return;
-  const name=document.getElementById("reviewName").value.trim();
-  const textValue=document.getElementById("reviewText").value.trim();
-  if(!name||!textValue){alert("Please enter your name and review.");return}
-  p.reviews=p.reviews||[];
-  p.reviews.push({
-    name, text:textValue,
-    stars:Number(document.getElementById("reviewStars").value)
-  });
-  save();closeModal("reviewModal");
-  renderProducts("homeProducts");renderProducts("shopProducts");
-  openDetails(p.id);
-}
-
-document.querySelectorAll(".modal-bg").forEach(bg=>{
-  bg.addEventListener("click",e=>{if(e.target===bg)bg.classList.remove("show")});
+  document.getElementById("formMessage").style.display="block";
+  this.reset();
 });
-
-updateCartCount();
-renderProducts("homeProducts");
-renderProducts("shopProducts");
 </script>
 </body>
 </html>
